@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in · TrueRoute Console</title>
+  <meta name="description" content="Sign in to your TrueRoute RCS Business Messaging workspace." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>TrueRoute</span></a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html#capabilities">Capabilities</a><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost is-active">Log in</a>
+        <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a demo</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" /><span>TrueRoute</span></a>
+      <button class="drawer-close" id="drawerClose" aria-label="Close navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a><a href="case-studies.html">Case Studies</a><a href="docs.html">API Docs</a><a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book a demo</a>
+    </div>
+  </div>
+
+  <main class="login-shell">
+    <div class="login-box">
+      <div class="form-card">
+        <div style="text-align: center; margin-bottom: 24px;">
+          <img src="assets/logo.svg" alt="TrueRoute" width="40" height="40" style="margin: 0 auto 12px;" />
+          <h1 style="margin: 0 0 6px; font-family: var(--font-display); font-size: 1.6rem;">Sign in to TrueRoute</h1>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">Enter your workspace email to receive a secure sign-in link.</p>
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="lEmail">Work Email</label>
+            <input class="field-input" id="lEmail" name="email" type="email" placeholder="you@company.in" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="lPass">Password</label>
+            <input class="field-input" id="lPass" name="password" type="password" placeholder="••••••••" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Continue to Console</button>
+          <div class="form-status" id="loginStatus" role="status" aria-live="polite"></div>
+        </form>
+
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); text-align: center; font-size: 0.84rem; color: var(--ink-muted);">
+          New to TrueRoute? <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="card-link">Book a demo to get onboarded</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer border-top">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>© 2026 TrueRoute. All rights reserved.</span>
+        <span>Made in India</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

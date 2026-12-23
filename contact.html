@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us · TrueRoute</title>
+  <meta name="description" content="Get in touch with TrueRoute for RCS Business Messaging demos, volume pricing, or white-label partnerships." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>TrueRoute</span></a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html#capabilities">Capabilities</a><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a demo</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" /><span>TrueRoute</span></a>
+      <button class="drawer-close" id="drawerClose" aria-label="Close navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="blog.html">Blog</a><a href="pricing.html">Pricing</a><a href="case-studies.html">Case Studies</a><a href="docs.html">API Docs</a><a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="login.html" class="btn btn-secondary btn-full">Log in</a>
+      <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book a demo</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="section-tag">Contact Us</span>
+        <h1>Talk to our <span class="cobalt-accent">RCS messaging team.</span></h1>
+        <p>Questions about Google RBM verification, API integration, or volume pricing? Reach out directly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="cName">Full Name</label>
+            <input class="field-input" id="cName" name="name" type="text" placeholder="Rohan Sharma" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="cEmail">Work Email</label>
+            <input class="field-input" id="cEmail" name="email" type="email" placeholder="rohan@company.in" required />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="cVol">Monthly Messaging Volume</label>
+            <select class="field-select" id="cVol" name="volume">
+              <option value="under-100k">Under 100,000 messages / mo</option>
+              <option value="100k-1m">100,000 – 1M messages / mo</option>
+              <option value="1m-plus">1M+ messages / mo</option>
+              <option value="whitelabel">White-Label / Agency Partner</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="cMsg">How can we help?</label>
+            <textarea class="field-textarea" id="cMsg" name="message" placeholder="Tell us about your use case or timeline..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <div class="form-status" id="contactStatus" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="usecase-flows">
+          <div class="surface-card">
+            <h3>Book a 30-minute live demo</h3>
+            <p style="margin-bottom: 16px;">Walk through Google RBM verification, live rich-card builders, and pricing slabs.</p>
+            <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="card-link">Schedule on Calendly →</a>
+          </div>
+          <div class="surface-card">
+            <h3>Chat on WhatsApp</h3>
+            <p style="margin-bottom: 16px;">Direct line to our onboarding team for quick questions and sandbox setup.</p>
+            <a href="https://wa.me/919876543210?text=Hi%20TrueRoute%20Team%2C%20I%27d%20like%20to%20know%20more%20about%20your%20RCS%20platform." target="_blank" rel="noopener noreferrer" class="card-link">Message on WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer border-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" /><span>TrueRoute</span></a><p>Google-verified RCS business messaging for modern brands. Made in India. For the world.</p></div>
+        <div class="footer-col"><h4>Product</h4><a href="index.html#capabilities">Capabilities</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact Us</a></div>
+        <div class="footer-col"><h4>Legal &amp; Docs</h4><a href="docs.html">API Docs</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 TrueRoute. All rights reserved.</span><span>Made in India</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

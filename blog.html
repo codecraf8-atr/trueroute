@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog · TrueRoute</title>
+  <meta name="description" content="Insights on Google RCS Business Messaging, RBM engineering, and mobile conversion benchmarks." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="30" height="30" /><span>TrueRoute</span></a>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html#capabilities">Capabilities</a>
+        <a href="about.html">About Us</a>
+        <a href="whitelabel.html">White-Label</a>
+        <a href="blog.html" class="is-active">Blog</a>
+        <a href="pricing.html">Pricing</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book a demo</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" /><span>TrueRoute</span></a>
+      <button class="drawer-close" id="drawerClose" aria-label="Close navigation menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="whitelabel.html">White-Label</a>
+      <a href="blog.html">Blog</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="docs.html">API Docs</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="login.html" class="btn btn-secondary btn-full">Log in</a>
+      <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book a demo</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="section-tag">Blog &amp; Engineering Notes</span>
+        <h1>Playbooks for <span class="cobalt-accent">verified business messaging.</span></h1>
+        <p>Practical guides on Google RBM verification, interactive card design, and SMS fallback architecture.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-row" role="tablist" aria-label="Filter articles">
+          <button type="button" class="filter-pill active" data-category="all">All</button>
+          <button type="button" class="filter-pill" data-category="strategy">Strategy</button>
+          <button type="button" class="filter-pill" data-category="product">Product</button>
+          <button type="button" class="filter-pill" data-category="engineering">Engineering</button>
+        </div>
+
+        <div class="cards-3">
+          <article class="surface-card blog-card" data-category="strategy">
+            <div class="blog-meta"><span>STRATEGY</span><span>4 MIN READ</span></div>
+            <h3>RCS vs. SMS: Why 15–30% CTR Is the New Baseline</h3>
+            <p>Why verified brand headers and native action buttons outperform shortened URLs across Indian mobile networks.</p>
+            <button type="button" class="blog-read-btn" data-title="RCS vs. SMS: Why 15–30% CTR Is the New Baseline" data-meta="STRATEGY · 4 MIN READ" data-body="Plain-text SMS forces customers to trust anonymous 6-character sender IDs and click unfamiliar shortened links. Google-verified RCS solves both trust and friction at the inbox layer: your brand logo, verified badge, product imagery, and 1-tap action buttons live directly inside Messages. Across D2C and fintech campaigns, this drives 90–95% open rates and 15–30% click-through rates.">Read article →</button>
+          </article>
+
+          <article class="surface-card blog-card" data-category="product">
+            <div class="blog-meta"><span>PRODUCT</span><span>5 MIN READ</span></div>
+            <h3>Google RBM Brand Verification: A 5-Day Checklist</h3>
+            <p>The exact logos, privacy links, and sample message templates carriers review before approving your RCS agent.</p>
+            <button type="button" class="blog-read-btn" data-title="Google RBM Brand Verification: A 5-Day Checklist" data-meta="PRODUCT · 5 MIN READ" data-body="Carrier onboarding doesn't have to stall for weeks. Prepare a 1024×1024 square brand logo, a 1440×448 banner image, your official support email/website, and 3 representative message templates (transactional, promotional, and opt-out). TrueRoute submits and tracks carrier approvals across Jio, Airtel, and Vi in 3–5 business days.">Read article →</button>
+          </article>
+
+          <article class="surface-card blog-card" data-category="engineering">
+            <div class="blog-meta"><span>ENGINEERING</span><span>6 MIN READ</span></div>
+            <h3>Designing Reliable SMS Fallback Without Duplicate Sends</h3>
+            <p>How idempotency keys and webhook state machines guarantee single-delivery across RCS and SMS.</p>
+            <button type="button" class="blog-read-btn" data-title="Designing Reliable SMS Fallback Without Duplicate Sends" data-meta="ENGINEERING · 6 MIN READ" data-body="When a handset is offline or lacks RCS support, naive retry loops can double-send messages. TrueRoute tracks every message with a single idempotency key and waits on carrier delivery status before invoking SMS fallback—ensuring each customer receives exactly one message.">Read article →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="articleModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <div>
+          <div class="blog-meta" id="modalMeta" style="margin-bottom: 8px;"></div>
+          <h2 id="modalTitle" style="margin: 0; font-family: var(--font-display); font-size: 1.5rem;"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close article">✕</button>
+      </div>
+      <p id="modalBody" style="color: var(--ink-muted); line-height: 1.7; margin: 0;"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer border-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="brand"><img src="assets/logo.svg" alt="" width="28" height="28" /><span>TrueRoute</span></a><p>Google-verified RCS business messaging for modern brands. Made in India. For the world.</p></div>
+        <div class="footer-col"><h4>Product</h4><a href="index.html#capabilities">Capabilities</a><a href="pricing.html">Pricing</a><a href="blog.html">Blog</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About Us</a><a href="whitelabel.html">White-Label</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact Us</a></div>
+        <div class="footer-col"><h4>Legal &amp; Docs</h4><a href="docs.html">API Docs</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 TrueRoute. All rights reserved.</span><span>Made in India</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

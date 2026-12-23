@@ -640,6 +640,89 @@
   });
 })();
 
+// Subpage Interactions: Blog filter + modal, Contact form, Login form
+(function initSubpages() {
+  // Blog category filtering
+  const filterPills = document.querySelectorAll('.filter-pill');
+  const blogCards = document.querySelectorAll('.blog-card');
+  if (filterPills.length && blogCards.length) {
+    filterPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const cat = pill.dataset.category;
+        filterPills.forEach((p) => p.classList.toggle('active', p === pill));
+        blogCards.forEach((card) => {
+          const show = cat === 'all' || card.dataset.category === cat;
+          card.style.display = show ? 'flex' : 'none';
+        });
+      });
+    });
+  }
+
+  // Blog article reader modal
+  const modal = document.getElementById('articleModal');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalMeta = document.getElementById('modalMeta');
+  const modalBody = document.getElementById('modalBody');
+  const modalClose = document.getElementById('modalClose');
+  if (modal && modalTitle && modalBody) {
+    document.querySelectorAll('.blog-read-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        modalTitle.textContent = btn.dataset.title || '';
+        modalMeta.textContent = btn.dataset.meta || '';
+        modalBody.textContent = btn.dataset.body || '';
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+    modalClose?.addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+  }
+
+  // Contact form
+  const contactForm = document.getElementById('contactForm');
+  const contactStatus = document.getElementById('contactStatus');
+  if (contactForm && contactStatus) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = contactForm.querySelector('[name="name"]')?.value.trim();
+      const email = contactForm.querySelector('[name="email"]')?.value.trim();
+      if (!name || !email) {
+        contactStatus.style.color = '#fb7185';
+        contactStatus.textContent = 'Please enter your name and work email.';
+        return;
+      }
+      contactStatus.style.color = '#34d399';
+      contactStatus.textContent = `Thanks ${name} — our RCS team will reach out to ${email} within 4 business hours.`;
+      contactForm.reset();
+    });
+  }
+
+  // Login form
+  const loginForm = document.getElementById('loginForm');
+  const loginStatus = document.getElementById('loginStatus');
+  if (loginForm && loginStatus) {
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = loginForm.querySelector('[name="email"]')?.value.trim();
+      if (!email) {
+        loginStatus.style.color = '#fb7185';
+        loginStatus.textContent = 'Enter your workspace email to continue.';
+        return;
+      }
+      loginStatus.style.color = '#34d399';
+      loginStatus.textContent = `Sign-in link sent to ${email}. Check your inbox or book a demo to activate a new workspace.`;
+    });
+  }
+})();
+
 // Scroll reveal
 (function initReveal() {
   const els = document.querySelectorAll('.reveal');

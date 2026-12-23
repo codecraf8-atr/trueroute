@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrueRoute · Verified RCS Business Messaging</title>
+  <meta name="description" content="TrueRoute delivers Google-verified RCS business messaging with rich cards, carousels, and AI-guided replies. 90–95% open rates, 15–30% CTR, and 4× higher conversion than SMS." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="TrueRoute Home">
+        <img src="assets/logo.svg" alt="" width="30" height="30" />
+        <span>TrueRoute</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#difference">Experience</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#workflow">How it Works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/919876543210?text=Hi%20TrueRoute%20Team%2C%20I%27d%20like%20to%20know%20more%20about%20your%20RCS%20platform." target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Reach out</a>
+        <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Book a demo
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE DRAWER ===== -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="#hero" class="brand" aria-label="TrueRoute Home">
+        <img src="assets/logo.svg" alt="" width="28" height="28" />
+        <span>TrueRoute</span>
+      </a>
+      <button class="drawer-close" id="drawerClose" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#difference">Experience</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#use-cases">Use Cases</a>
+      <a href="#workflow">How it Works</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book a demo</a>
+      <a href="https://wa.me/919876543210?text=Hi%20TrueRoute%20Team%2C%20I%27d%20like%20to%20know%20more%20about%20your%20RCS%20platform." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">Reach out on WhatsApp</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== ASYMMETRIC EDITORIAL HERO ===== -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="verified-dot" aria-hidden="true"></span>
+            Google-Verified RCS Business Messaging
+          </div>
+
+          <h1 class="hero-title">
+            Your customers don't read SMS.<br />
+            <span class="cobalt-accent">They experience RCS.</span>
+          </h1>
+
+          <p class="hero-sub">
+            1.5 billion monthly active users across 700+ carriers. Deliver verified rich media,
+            interactive carousels, and AI-guided replies with 90–95% open rates and 4× higher conversion than SMS.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              Book a demo
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#capabilities" class="btn btn-secondary btn-lg">Explore capabilities</a>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-showcase-card">
+            <div class="showcase-top">
+              <div class="showcase-brand">
+                <span class="brand-badge-tr">TR</span>
+                <div>
+                  <div class="showcase-name">
+                    TrueRoute Commerce
+                    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-label="Verified">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="showcase-sub">Google Verified · Native Inbox</div>
+                </div>
+              </div>
+              <span class="showcase-tag">RCS</span>
+            </div>
+
+            <div class="showcase-media">
+              <img src="assets/product-sneaker.jpg" alt="AeroKnit Runner studio product shot" />
+            </div>
+
+            <div class="showcase-body">
+              <div class="showcase-title">AeroKnit v2 — Early Access</div>
+              <p class="showcase-desc">Your size (UK 9) is back in stock. Checkout directly inside Messages with 1-tap express delivery.</p>
+              <div class="showcase-actions">
+                <span class="pill-action primary">Buy Now · ₹6,499</span>
+                <span class="pill-action">Track Order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="metrics-strip" role="list" aria-label="RCS Performance Metrics">
+          <div class="metric-cell" role="listitem">
+            <div class="metric-value">1.5B</div>
+            <div class="metric-label">Monthly active users</div>
+          </div>
+          <div class="metric-cell" role="listitem">
+            <div class="metric-value">700+</div>
+            <div class="metric-label">Carriers supporting RCS</div>
+          </div>
+          <div class="metric-cell" role="listitem">
+            <div class="metric-value">95%</div>
+            <div class="metric-label">Average open rate</div>
+          </div>
+          <div class="metric-cell" role="listitem">
+            <div class="metric-value">4×</div>
+            <div class="metric-label">Higher conversion vs SMS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THE DIFFERENCE: SMS VS RCS ===== -->
+    <section id="difference" class="section border-top surface-white">
+      <div class="container split-grid">
+        <div class="split-copy reveal">
+          <span class="section-tag">The Difference</span>
+          <h2 class="section-title">
+            One is a text.<br />
+            <span class="cobalt-accent">The other is a conversation.</span>
+          </h2>
+          <p class="section-body">
+            RCS messages display your verified brand name, logo, and Google trust badge right in the native inbox.
+            Support crisp product media, carousels, and up to 4 action buttons per card — driving
+            <strong>15–30% click-through rates</strong>, up to 7× higher than legacy SMS.
+          </p>
+          <ul class="feature-checklist">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 5.5L8 14L3.5 9.5" stroke="#0F52FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Verified sender identity with official brand logo</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 5.5L8 14L3.5 9.5" stroke="#0F52FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Native app-like actions without leaving Messages</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 5.5L8 14L3.5 9.5" stroke="#0F52FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Automatic SMS fallback only when needed</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="comparison-stage reveal">
+          <div class="mobile-compare-tabs" role="tablist" aria-label="Compare SMS and RCS">
+            <button class="compare-tab" role="tab" aria-selected="false" data-compare="sms">Legacy SMS</button>
+            <button class="compare-tab active" role="tab" aria-selected="true" data-compare="rcs">Verified RCS</button>
+          </div>
+
+          <div class="comparison-phones">
+            <!-- Legacy SMS -->
+            <div class="phone-mockup phone-sms" data-panel="sms">
+              <div class="phone-chrome">
+                <span class="phone-time">10:42</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">4G</span>
+              </div>
+              <div class="chat-header sms-header">
+                <div class="avatar-anon">?</div>
+                <div>
+                  <div class="sender-name">AD-TRNDKT</div>
+                  <div class="sender-sub">Unverified shortcode</div>
+                </div>
+              </div>
+              <div class="chat-body">
+                <div class="sms-bubble">
+                  FLAT 30% OFF on Footwear! Shop now before midnight: http://bit.ly/3xK9qP2. T&amp;C apply. Reply STOP to opt out.
+                </div>
+                <div class="sms-meta">Plain text · 1.8% avg CTR</div>
+              </div>
+            </div>
+
+            <!-- Verified RCS -->
+            <div class="phone-mockup phone-rcs active-panel" data-panel="rcs">
+              <div class="phone-chrome">
+                <span class="phone-time">10:42</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">5G</span>
+              </div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">
+                    TrueRoute Store
+                    <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-label="Google Verified">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="sender-sub">Google Verified Business</div>
+                </div>
+              </div>
+              <div class="chat-body">
+                <div class="rcs-card-mini">
+                  <img src="assets/product-sneaker.jpg" alt="Minimalist matte-black running sneaker" class="rcs-card-img" />
+                  <div class="rcs-card-content">
+                    <div class="rcs-card-title">AeroKnit Runner · Obsidian</div>
+                    <div class="rcs-card-desc">Early-access drop. Free express shipping on your size.</div>
+                    <div class="rcs-card-actions">
+                      <button type="button" class="rcs-action-btn primary-action" data-toast="Opening instant checkout for AeroKnit Runner">Shop Now · ₹6,499</button>
+                      <button type="button" class="rcs-action-btn" data-toast="Showing EU/UK/IND size guide">Check Size Guide</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="rcs-meta">Verified RCS · 15–30% avg CTR</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAPABILITIES ===== -->
+    <section id="capabilities" class="section border-top">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Built on Google RBM standards</h2>
+          <p class="section-body">Interactive cards, carousels, and quick replies inside native Android and iOS Messages.</p>
+        </div>
+
+        <!-- 1. Rich Cards -->
+        <div class="capability-row reveal">
+          <div class="capability-copy">
+            <span class="spec-badge">Google RBM · Rich Cards</span>
+            <h3>Up to 4 action buttons per card</h3>
+            <p>
+              Send high-resolution images, videos, GIFs, or PDFs up to 10MB per file.
+              Pair each card with a structured title, description, and up to 4 deep-linked actions.
+              RCS messages with rich media drive <strong>20% of all campaign clicks</strong>.
+            </p>
+            <div class="capability-hint">Try tapping any action button in the preview →</div>
+          </div>
+
+          <div class="capability-stage">
+            <div class="phone-frame">
+              <div class="phone-chrome">
+                <span class="phone-time">11:15</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">5G</span>
+              </div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">
+                    TrueRoute Commerce
+                    <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="sender-sub">Verified Brand</div>
+                </div>
+              </div>
+              <div class="chat-body">
+                <div class="rcs-card-full">
+                  <img src="assets/product-sneaker.jpg" alt="AeroKnit Runner studio shot" class="rcs-card-img-lg" />
+                  <div class="rcs-card-content">
+                    <div class="rcs-card-title">AeroKnit v2 — Limited Release</div>
+                    <div class="rcs-card-desc">Breathable engineered knit with dual-density cushioning. Dispatched within 24 hours.</div>
+                    <div class="rcs-action-stack">
+                      <button type="button" class="rcs-action-btn" data-toast="Added AeroKnit v2 to bag (₹6,499)">Buy Now · ₹6,499</button>
+                      <button type="button" class="rcs-action-btn" data-toast="Checking store availability near you">Find Nearby Store</button>
+                      <button type="button" class="rcs-action-btn" data-toast="Saved AeroKnit v2 to wishlist">Save for Later</button>
+                      <button type="button" class="rcs-action-btn" data-toast="Opening live order tracker">Track Existing Order</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone-toast" id="richCardToast" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Carousels -->
+        <div class="capability-row reverse reveal">
+          <div class="capability-copy">
+            <span class="spec-badge">Google RBM · Carousels</span>
+            <h3>2 to 10 rich cards in a single message</h3>
+            <p>
+              Horizontally scrollable product cards built for catalogs and multi-item drops.
+              RCS carousels generate <strong>19% of all click-throughs</strong>
+              right inside the messaging app.
+            </p>
+            <div class="carousel-controls-external">
+              <button type="button" class="btn-icon" id="carouselPrev" aria-label="Previous product card">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <div class="carousel-dots" id="carouselDots" aria-hidden="true">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <button type="button" class="btn-icon" id="carouselNext" aria-label="Next product card">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="capability-stage">
+            <div class="phone-frame">
+              <div class="phone-chrome">
+                <span class="phone-time">11:18</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">5G</span>
+              </div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">
+                    TrueRoute Catalog
+                    <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="sender-sub">4 items · Swipe to browse</div>
+                </div>
+              </div>
+              <div class="chat-body">
+                <div class="rcs-carousel-track" id="carouselTrack">
+                  <article class="carousel-card">
+                    <img src="assets/product-headphones.jpg" alt="Studio wireless headphones" />
+                    <div class="carousel-card-body">
+                      <div class="carousel-card-title">Studio ANC Headphones</div>
+                      <div class="carousel-card-price">₹14,990</div>
+                      <button type="button" class="rcs-action-btn" data-toast="Selected Studio ANC Headphones">View Details</button>
+                    </div>
+                  </article>
+                  <article class="carousel-card">
+                    <img src="assets/product-watch.jpg" alt="Brushed titanium smartwatch" />
+                    <div class="carousel-card-body">
+                      <div class="carousel-card-title">Apex Titanium Watch</div>
+                      <div class="carousel-card-price">₹22,499</div>
+                      <button type="button" class="rcs-action-btn" data-toast="Selected Apex Titanium Watch">View Details</button>
+                    </div>
+                  </article>
+                  <article class="carousel-card">
+                    <img src="assets/product-backpack.jpg" alt="Technical commuter backpack" />
+                    <div class="carousel-card-body">
+                      <div class="carousel-card-title">Metro Tech Pack 24L</div>
+                      <div class="carousel-card-price">₹5,299</div>
+                      <button type="button" class="rcs-action-btn" data-toast="Selected Metro Tech Pack 24L">View Details</button>
+                    </div>
+                  </article>
+                  <article class="carousel-card">
+                    <img src="assets/product-sneaker.jpg" alt="AeroKnit running sneaker" />
+                    <div class="carousel-card-body">
+                      <div class="carousel-card-title">AeroKnit Runner</div>
+                      <div class="carousel-card-price">₹6,499</div>
+                      <button type="button" class="rcs-action-btn" data-toast="Selected AeroKnit Runner">View Details</button>
+                    </div>
+                  </article>
+                </div>
+                <div class="phone-toast" id="carouselToast" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Suggested Replies & AI -->
+        <div class="capability-row reveal">
+          <div class="capability-copy">
+            <span class="spec-badge">Google RBM · Suggested Replies + AI</span>
+            <h3>Multiple quick-reply suggestions per message</h3>
+            <p>
+              Persistent suggestion chips stay accessible throughout the thread.
+              Brands pairing RCS with interactive suggestions achieve <strong>37% average click rates</strong>,
+              with <strong>20% of clicks coming directly from quick replies</strong> — while AI agents cut service costs by <strong>30%+</strong>.
+            </p>
+            <div class="capability-hint">Tap a reply chip inside the phone to test the AI flow →</div>
+          </div>
+
+          <div class="capability-stage">
+            <div class="phone-frame">
+              <div class="phone-chrome">
+                <span class="phone-time">11:24</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">5G</span>
+              </div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">
+                    TrueRoute Concierge
+                    <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="sender-sub">AI Assistant · Instant reply</div>
+                </div>
+              </div>
+              <div class="chat-body chat-thread" id="aiChatThread">
+                <div class="msg-bot">
+                  Hi Rohan — your order <strong>#TR-4092</strong> is out for delivery today. How can I help?
+                </div>
+              </div>
+              <div class="suggestion-bar" id="suggestionBar">
+                <button type="button" class="chip-btn" data-reply="Track Order">Track Order</button>
+                <button type="button" class="chip-btn" data-reply="Reschedule Delivery">Reschedule</button>
+                <button type="button" class="chip-btn" data-reply="Talk to Stylist">Talk to Stylist</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDUSTRY USE CASES ===== -->
+    <section id="use-cases" class="section border-top surface-white">
+      <div class="container">
+        <div class="usecases-header reveal">
+          <div>
+            <span class="section-tag">Use Cases</span>
+            <h2 class="section-title">Real RCS flows <span class="cobalt-accent">across industries</span></h2>
+          </div>
+          <div class="usecase-tabs" role="tablist" aria-label="Industry Use Cases">
+            <button type="button" class="uc-tab active" role="tab" aria-selected="true" data-uc="retail">D2C &amp; Retail</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="fintech">Banking &amp; Fintech</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="travel">Travel &amp; Mobility</button>
+            <button type="button" class="uc-tab" role="tab" aria-selected="false" data-uc="health">Healthcare</button>
+          </div>
+        </div>
+
+        <div class="usecase-grid reveal" id="usecasePanel">
+          <div class="usecase-detail">
+            <span class="mono-pill" id="ucBadge">RETAIL &amp; E-COMMERCE</span>
+            <h3 id="ucTitle">Recover carts and drive repeat orders inside Messages</h3>
+            <p id="ucDesc">
+              Replace plain-text promo links with verified product cards, size selectors, and 1-tap UPI or checkout links that convert up to 4× higher than SMS.
+            </p>
+            <div class="uc-metrics">
+              <div class="uc-stat">
+                <span class="uc-stat-val" id="ucStat1">28%</span>
+                <span class="uc-stat-lbl" id="ucLbl1">Avg. click-through rate</span>
+              </div>
+              <div class="uc-stat">
+                <span class="uc-stat-val" id="ucStat2">3.8×</span>
+                <span class="uc-stat-lbl" id="ucLbl2">Cart recovery lift</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="usecase-flows">
+            <div class="flow-card">
+              <div class="flow-step-num">01</div>
+              <div>
+                <h4 id="ucFlow1Title">Abandoned Cart Drops</h4>
+                <p id="ucFlow1Desc">Send the exact product photo, live price, and a single "Complete Checkout" action button.</p>
+              </div>
+            </div>
+            <div class="flow-card">
+              <div class="flow-step-num">02</div>
+              <div>
+                <h4 id="ucFlow2Title">Live Order &amp; Delivery Updates</h4>
+                <p id="ucFlow2Desc">Interactive courier tracking and 1-tap delivery slot rescheduling without app downloads.</p>
+              </div>
+            </div>
+            <div class="flow-card">
+              <div class="flow-step-num">03</div>
+              <div>
+                <h4 id="ucFlow3Title">Back-in-Stock &amp; VIP Launches</h4>
+                <p id="ucFlow3Desc">Notify high-intent shoppers with verified carousels before inventory sells out.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="usecase-live-demo">
+            <div class="live-demo-bar">
+              <span class="live-demo-label"><span class="live-pulse" aria-hidden="true"></span> RCS IN ACTION</span>
+              <div class="live-demo-controls">
+                <button type="button" class="demo-ctrl-btn" id="ucPlayToggle" aria-label="Pause animation">Pause</button>
+                <button type="button" class="demo-ctrl-btn" id="ucReplayBtn" aria-label="Replay animation">Replay</button>
+              </div>
+            </div>
+            <div class="demo-progress-track"><div class="demo-progress-fill" id="ucProgressFill"></div></div>
+
+            <div class="phone-frame phone-live-action">
+              <div class="phone-chrome">
+                <span class="phone-time">12:04</span>
+                <span class="phone-notch"></span>
+                <span class="phone-signal">5G</span>
+              </div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand" id="ucPhoneAvatar">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">
+                    <span id="ucPhoneSender">TrueRoute Store</span>
+                    <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <circle cx="10" cy="10" r="9" fill="#0F52FF"/>
+                      <path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="sender-sub">Google Verified Business</div>
+                </div>
+              </div>
+              <div class="chat-body live-action-body" id="ucLiveBody">
+                <!-- Animated steps injected by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 3-Video Live RCS Reel -->
+        <div class="video-reel-header reveal">
+          <h3>More RCS flows in action</h3>
+          <p>Watch multi-step customer conversations happen inside native Messages.</p>
+        </div>
+
+        <div class="video-reel-grid reveal" id="videoReelGrid">
+          <!-- Video 1: Cart Recovery -->
+          <div class="reel-card">
+            <div class="live-demo-bar">
+              <span class="live-demo-label"><span class="live-pulse" aria-hidden="true"></span> D2C · CART RECOVERY</span>
+              <div class="live-demo-controls">
+                <button type="button" class="demo-ctrl-btn reel-play-btn" data-reel="0">Pause</button>
+                <button type="button" class="demo-ctrl-btn reel-replay-btn" data-reel="0">Replay</button>
+              </div>
+            </div>
+            <div class="demo-progress-track"><div class="demo-progress-fill" id="reelProg0"></div></div>
+            <div class="phone-frame phone-live-action">
+              <div class="phone-chrome"><span class="phone-time">14:10</span><span class="phone-notch"></span><span class="phone-signal">5G</span></div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">TR</div>
+                <div class="sender-info">
+                  <div class="sender-name">TrueRoute Store <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#0F52FF"/><path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  <div class="sender-sub">Google Verified Business</div>
+                </div>
+              </div>
+              <div class="chat-body live-action-body" id="reelBody0"></div>
+            </div>
+          </div>
+
+          <!-- Video 2: Banking Alert -->
+          <div class="reel-card">
+            <div class="live-demo-bar">
+              <span class="live-demo-label"><span class="live-pulse" aria-hidden="true"></span> FINTECH · CARD SECURITY</span>
+              <div class="live-demo-controls">
+                <button type="button" class="demo-ctrl-btn reel-play-btn" data-reel="1">Pause</button>
+                <button type="button" class="demo-ctrl-btn reel-replay-btn" data-reel="1">Replay</button>
+              </div>
+            </div>
+            <div class="demo-progress-track"><div class="demo-progress-fill" id="reelProg1"></div></div>
+            <div class="phone-frame phone-live-action">
+              <div class="phone-chrome"><span class="phone-time">16:25</span><span class="phone-notch"></span><span class="phone-signal">5G</span></div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">AB</div>
+                <div class="sender-info">
+                  <div class="sender-name">Apex Bank Alerts <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#0F52FF"/><path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  <div class="sender-sub">Google Verified Business</div>
+                </div>
+              </div>
+              <div class="chat-body live-action-body" id="reelBody1"></div>
+            </div>
+          </div>
+
+          <!-- Video 3: Travel Boarding Pass -->
+          <div class="reel-card">
+            <div class="live-demo-bar">
+              <span class="live-demo-label"><span class="live-pulse" aria-hidden="true"></span> TRAVEL · WEB CHECK-IN</span>
+              <div class="live-demo-controls">
+                <button type="button" class="demo-ctrl-btn reel-play-btn" data-reel="2">Pause</button>
+                <button type="button" class="demo-ctrl-btn reel-replay-btn" data-reel="2">Replay</button>
+              </div>
+            </div>
+            <div class="demo-progress-track"><div class="demo-progress-fill" id="reelProg2"></div></div>
+            <div class="phone-frame phone-live-action">
+              <div class="phone-chrome"><span class="phone-time">18:05</span><span class="phone-notch"></span><span class="phone-signal">5G</span></div>
+              <div class="chat-header rcs-header">
+                <div class="avatar-brand">IA</div>
+                <div class="sender-info">
+                  <div class="sender-name">IndiAir Express <svg class="verified-tick" width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#0F52FF"/><path d="M6.5 10.2L8.8 12.5L13.5 7.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  <div class="sender-sub">Google Verified Business</div>
+                </div>
+              </div>
+              <div class="chat-body live-action-body" id="reelBody2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS & DEVELOPER API ===== -->
+    <section id="workflow" class="section border-top">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-tag">How It Works</span>
+          <h2 class="section-title">From brand verification to live traffic in days</h2>
+          <p class="section-body">Launch through our campaign dashboard or integrate directly into your backend with a single REST API.</p>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Google RBM Verification</h3>
+            <p>We handle carrier onboarding and Google Business verification so your brand name, logo, and trust badge appear in every inbox.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Design or Call the API</h3>
+            <p>Build rich cards, carousels, and suggested replies visually—or trigger transactional RCS payloads from your existing stack.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Deliver &amp; Measure</h3>
+            <p>Automatic SMS fallback ensures 100% reach while real-time webhooks track delivered, read, and button-click events.</p>
+          </div>
+        </div>
+
+        <div class="api-panel reveal">
+          <div class="api-copy">
+            <span class="spec-badge">Developer-First REST API</span>
+            <h3>One payload. Verified rich delivery.</h3>
+            <p>
+              Send rich cards, carousels, and quick replies with clean JSON. Receive delivery, read-receipt, and tap webhooks directly in your backend.
+            </p>
+            <ul class="feature-checklist">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 5.5L8 14L3.5 9.5" stroke="#0F52FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Sub-200ms API ingestion &amp; automatic SMS fallback</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 5.5L8 14L3.5 9.5" stroke="#0F52FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Signed webhooks for Read, Click &amp; Reply events</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="code-window" aria-label="Example TrueRoute API Request">
+            <div class="code-header">
+              <span class="code-lang">POST /v1/messages/rcs</span>
+              <button type="button" class="copy-code-btn" id="copyCodeBtn">Copy</button>
+            </div>
+            <pre class="code-block"><code>{
+  "to": "+919876543210",
+  "agentId": "trueroute_commerce_in",
+  "fallbackSms": true,
+  "richCard": {
+    "title": "AeroKnit v2 — Shipped",
+    "mediaUrl": "https://cdn.trueroute.in/aeroknit.jpg",
+    "suggestions": [
+      { "type": "openUrl", "label": "Track Live", "url": "https://..." },
+      { "type": "reply", "label": "Reschedule" }
+    ]
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING & WHITE-LABEL ===== -->
+    <section id="pricing" class="section border-top surface-white">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-tag">Pricing &amp; Plans</span>
+          <h2 class="section-title">Transparent pricing. <span class="cobalt-accent">Built to scale.</span></h2>
+          <p class="section-body">Pay per delivered message. No setup fees or long-term lock-ins.</p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <article class="plan-card">
+            <div class="plan-name">Growth</div>
+            <p class="plan-desc">For D2C brands and teams launching verified RCS campaigns.</p>
+            <div class="plan-price">Pay-as-you-go <span>/ delivered</span></div>
+            <ul class="plan-features">
+              <li>Google RBM Brand Verification included</li>
+              <li>Rich Cards, Carousels &amp; Suggested Replies</li>
+              <li>Automatic SMS fallback routing</li>
+              <li>Campaign analytics &amp; click tracking</li>
+            </ul>
+            <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">Start with Growth</a>
+          </article>
+
+          <article class="plan-card featured-plan">
+            <div class="plan-top-row">
+              <div class="plan-name">Enterprise</div>
+              <span class="plan-badge">Most Popular</span>
+            </div>
+            <p class="plan-desc">For high-volume brands, fintechs, and automated AI support.</p>
+            <div class="plan-price">Custom Volume <span>/ committed</span></div>
+            <ul class="plan-features">
+              <li>Lowest per-message volume tiers</li>
+              <li>Dedicated REST API &amp; signed webhooks</li>
+              <li>AI Concierge &amp; CRM integrations</li>
+              <li>Dedicated deliverability engineer</li>
+            </ul>
+            <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Book a demo</a>
+          </article>
+
+          <article class="plan-card" id="whitelabel">
+            <div class="plan-name">White-Label Partner</div>
+            <p class="plan-desc">For agencies and CPaaS providers reselling RCS under their brand.</p>
+            <div class="plan-price">Partner Tiers <span>/ multi-tenant</span></div>
+            <ul class="plan-features">
+              <li>Custom domain &amp; branded client portal</li>
+              <li>Multi-tenant workspaces &amp; billing rules</li>
+              <li>Full API &amp; agency onboarding support</li>
+              <li>Priority carrier routing across 700+ networks</li>
+            </ul>
+            <a href="https://wa.me/919876543210?text=Hi%20TrueRoute%20Team%2C%20I%27d%20like%20to%20discuss%20White-Label%20RCS." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">Partner with us</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section border-top">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Common questions</h2>
+          <p class="section-body">Answers on verification, fallback, and integration.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How long does Google RBM brand verification take?</summary>
+            <p>Most businesses complete Google Business Messaging verification in 3 to 5 business days. We handle the carrier paperwork and brand asset review.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if a customer's phone doesn't support RCS?</summary>
+            <p>TrueRoute automatically routes the message via standard SMS fallback when enabled, ensuring 100% delivery reach across feature phones and older handsets.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does RCS work on both Android and iPhone?</summary>
+            <p>Yes. RCS is natively supported on Android Messages globally and on iPhone with iOS 18+ across supported carriers—giving you unified rich-messaging reach.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can we integrate TrueRoute with our existing CRM or backend?</summary>
+            <p>Yes. Use our REST API to trigger rich cards, carousels, and OTP/order flows directly from your backend, with real-time webhooks for delivery, read, and tap events.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CLOSING CTA ===== -->
+    <section id="closing" class="section border-top closing-section">
+      <div class="container closing-inner reveal">
+        <div class="closing-brand">TrueRoute</div>
+        <h2 class="closing-title">
+          RCS is replacing legacy business SMS.<br />
+          <span class="cobalt-accent">Start sending verified messages with TrueRoute.</span>
+        </h2>
+        <p class="closing-sub">Made in India. For the world.</p>
+        <div class="hero-cta centered-cta">
+          <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Book a demo
+          </a>
+          <a href="https://wa.me/919876543210?text=Hi%20TrueRoute%20Team%2C%20I%27d%20like%20to%20know%20more%20about%20your%20RCS%20platform." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+            Reach out on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer border-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">
+            <img src="assets/logo.svg" alt="" width="28" height="28" />
+            <span>TrueRoute</span>
+          </a>
+          <p>Google-verified RCS business messaging for modern brands. Made in India. For the world.</p>
+          <div class="social-row">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="TrueRoute on LinkedIn" class="social-link">in</a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="TrueRoute on X" class="social-link">𝕏</a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="TrueRoute on YouTube" class="social-link">▶</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="TrueRoute on Instagram" class="social-link">IG</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#difference">Experience</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#whitelabel">White-Label</a>
+          <a href="https://calendly.com/codecraf8/30min" target="_blank" rel="noopener noreferrer">Book a Demo</a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Developers</h4>
+          <a href="#capabilities">Google RBM Specs</a>
+          <a href="#workflow">REST API &amp; Webhooks</a>
+          <a href="#closing">Privacy &amp; Terms</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 TrueRoute. All rights reserved.</span>
+        <span class="made-in">Made in India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

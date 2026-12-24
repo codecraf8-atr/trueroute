@@ -44,20 +44,22 @@
       <div class="form-card">
         <div style="text-align: center; margin-bottom: 24px;">
           <img src="assets/logo.svg" alt="TrueRoute" width="40" height="40" style="margin: 0 auto 12px;" />
-          <h1 style="margin: 0 0 6px; font-family: var(--font-display); font-size: 1.6rem;">Sign in to TrueRoute</h1>
-          <p style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">Enter your workspace email to receive a secure sign-in link.</p>
+          <h1 style="margin: 0 0 6px; font-family: var(--font-display); font-size: 1.6rem;">Console Access</h1>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">Enter your work email to receive your workspace sign-in link or request console access.</p>
         </div>
 
-        <form id="loginForm" novalidate>
+        <form id="loginForm" name="console-access" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="console-access" />
+          <p class="sr-only"><label>Don't fill this out: <input name="bot-field" /></label></p>
           <div class="field-group">
             <label class="field-label" for="lEmail">Work Email</label>
             <input class="field-input" id="lEmail" name="email" type="email" placeholder="you@company.in" required />
           </div>
           <div class="field-group">
-            <label class="field-label" for="lPass">Password</label>
-            <input class="field-input" id="lPass" name="password" type="password" placeholder="••••••••" />
+            <label class="field-label" for="lCompany">Company / Agency Name</label>
+            <input class="field-input" id="lCompany" name="company" type="text" placeholder="Acme Retail Pvt. Ltd." />
           </div>
-          <button type="submit" class="btn btn-primary btn-full">Continue to Console</button>
+          <button type="submit" class="btn btn-primary btn-full">Request Sign-In Link</button>
           <div class="form-status" id="loginStatus" role="status" aria-live="polite"></div>
         </form>
 

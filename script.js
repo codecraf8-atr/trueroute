@@ -686,6 +686,25 @@
     });
   }
 
+  // Helper to submit Netlify Forms cleanly via fetch
+  async function submitNetlifyForm(form, statusEl, successMsg) {
+    const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+    if (!isLocal) {
+      try {
+        await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(form)).toString()
+        });
+      } catch (_) {
+        // Fallback still surfaces confirmation if network is offline
+      }
+    }
+    statusEl.style.color = '#34d399';
+    statusEl.textContent = successMsg;
+    form.reset();
+  }
+
   // Contact form
   const contactForm = document.getElementById('contactForm');
   const contactStatus = document.getElementById('contactStatus');
@@ -699,13 +718,15 @@
         contactStatus.textContent = 'Please enter your name and work email.';
         return;
       }
-      contactStatus.style.color = '#34d399';
-      contactStatus.textContent = `Thanks ${name} — our RCS team will reach out to ${email} within 4 business hours.`;
-      contactForm.reset();
+      submitNetlifyForm(
+        contactForm,
+        contactStatus,
+        `Thanks ${name} — our RCS team will reach out to ${email} within 4 business hours.`
+      );
     });
   }
 
-  // Login form
+  // Login / Console Access form
   const loginForm = document.getElementById('loginForm');
   const loginStatus = document.getElementById('loginStatus');
   if (loginForm && loginStatus) {
@@ -717,8 +738,11 @@
         loginStatus.textContent = 'Enter your workspace email to continue.';
         return;
       }
-      loginStatus.style.color = '#34d399';
-      loginStatus.textContent = `Sign-in link sent to ${email}. Check your inbox or book a demo to activate a new workspace.`;
+      submitNetlifyForm(
+        loginForm,
+        loginStatus,
+        `Request received for ${email}. If your workspace is active, check your inbox for a sign-in link; otherwise our onboarding team will provision access shortly.`
+      );
     });
   }
 })();

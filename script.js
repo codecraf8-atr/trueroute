@@ -55,6 +55,8 @@
     document.body.style.overflow = open ? 'hidden' : '';
     if (open) {
       closeBtn.focus();
+    } else {
+      toggle.focus();
     }
   }
 
@@ -283,9 +285,14 @@
     }
   };
 
+  const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   let currentKey = 'retail';
-  let isPlaying = true;
+  let isPlaying = !prefersReduced;
   let timers = [];
+  if (prefersReduced && playToggle) {
+    playToggle.textContent = 'Play';
+    playToggle.setAttribute('aria-label', 'Play animation');
+  }
 
   function clearTimers() {
     timers.forEach(clearTimeout);
@@ -496,7 +503,12 @@
     }
   ];
 
-  const state = scenarios.map(() => ({ playing: true, timers: [] }));
+  const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const state = scenarios.map((_, idx) => {
+    const playBtn = document.querySelector(`.reel-play-btn[data-reel="${idx}"]`);
+    if (prefersReduced && playBtn) playBtn.textContent = 'Play';
+    return { playing: !prefersReduced, timers: [] };
+  });
 
   function clearReelTimers(idx) {
     state[idx].timers.forEach(clearTimeout);
@@ -624,14 +636,29 @@
   scenarios.forEach((_, idx) => playReel(idx));
 })();
 
-// Copy API Payload button
+// Copy API Payload button (scoped to its own .code-window with fallback)
 (function initCopyCode() {
-  const btn = document.getElementById('copyCodeBtn');
-  const code = document.querySelector('.code-block code');
-  if (!btn || !code) return;
-
-  btn.addEventListener('click', () => {
-    navigator.clipboard?.writeText(code.textContent).then(() => {
+  document.querySelectorAll('.copy-code-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.closest('.code-window')?.querySelector('.code-block code');
+      if (!code) return;
+      const text = code.textContent || '';
+      try {
+        if (navigator.clipboard?.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          throw new Error('Clipboard API unavailable');
+        }
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
       btn.textContent = 'Copied!';
       setTimeout(() => {
         btn.textContent = 'Copy';
@@ -664,45 +691,66 @@
   const modalMeta = document.getElementById('modalMeta');
   const modalBody = document.getElementById('modalBody');
   const modalClose = document.getElementById('modalClose');
-  if (modal && modalTitle && modalBody) {
+  let lastTrigger = null;
+
+  function closeArticleModal() {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    lastTrigger?.focus();
+  }
+
+  if (modal && modalTitle && modalMeta && modalBody) {
     document.querySelectorAll('.blog-read-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
+        lastTrigger = btn;
         modalTitle.textContent = btn.dataset.title || '';
         modalMeta.textContent = btn.dataset.meta || '';
         modalBody.textContent = btn.dataset.body || '';
         modal.classList.add('open');
         modal.setAttribute('aria-hidden', 'false');
+        modalClose?.focus();
       });
     });
-    modalClose?.addEventListener('click', () => {
-      modal.classList.remove('open');
-      modal.setAttribute('aria-hidden', 'true');
-    });
+    modalClose?.addEventListener('click', closeArticleModal);
     modal.addEventListener('click', (e) => {
-      if (e.target === modal) {
-        modal.classList.remove('open');
-        modal.setAttribute('aria-hidden', 'true');
+      if (e.target === modal) closeArticleModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) {
+        closeArticleModal();
       }
     });
   }
 
-  // Helper to submit Netlify Forms cleanly via fetch
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  // Helper to submit Netlify Forms cleanly via fetch with real error handling
   async function submitNetlifyForm(form, statusEl, successMsg) {
     const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
-    if (!isLocal) {
-      try {
-        await fetch('/', {
+    const submitBtn = form.querySelector('[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
+
+    try {
+      if (!isLocal) {
+        const res = await fetch('/', {
           method: 'POST',
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
           body: new URLSearchParams(new FormData(form)).toString()
         });
-      } catch (_) {
-        // Fallback still surfaces confirmation if network is offline
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
       }
+      statusEl.style.color = '#34d399';
+      statusEl.textContent = successMsg;
+      form.reset();
+    } catch (_) {
+      statusEl.style.color = '#fb7185';
+      statusEl.textContent = 'Could not submit right now. Please try again or reach us via WhatsApp.';
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
-    statusEl.style.color = '#34d399';
-    statusEl.textContent = successMsg;
-    form.reset();
   }
 
   // Contact form
@@ -713,9 +761,9 @@
       e.preventDefault();
       const name = contactForm.querySelector('[name="name"]')?.value.trim();
       const email = contactForm.querySelector('[name="email"]')?.value.trim();
-      if (!name || !email) {
+      if (!name || !email || !emailPattern.test(email)) {
         contactStatus.style.color = '#fb7185';
-        contactStatus.textContent = 'Please enter your name and work email.';
+        contactStatus.textContent = 'Please enter your name and a valid work email.';
         return;
       }
       submitNetlifyForm(
@@ -733,9 +781,9 @@
     loginForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const email = loginForm.querySelector('[name="email"]')?.value.trim();
-      if (!email) {
+      if (!email || !emailPattern.test(email)) {
         loginStatus.style.color = '#fb7185';
-        loginStatus.textContent = 'Enter your workspace email to continue.';
+        loginStatus.textContent = 'Please enter a valid workspace email.';
         return;
       }
       submitNetlifyForm(

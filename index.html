@@ -47,7 +47,7 @@
   </header>
 
   <!-- ===== MOBILE DRAWER ===== -->
-  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
     <div class="mobile-drawer-header">
       <a href="#hero" class="brand" aria-label="TrueRoute Home">
         <img src="assets/logo.svg" alt="" width="28" height="28" />
@@ -244,7 +244,7 @@
               </div>
               <div class="chat-body">
                 <div class="rcs-card-mini">
-                  <img src="assets/product-sneaker.jpg" alt="Minimalist matte-black running sneaker" class="rcs-card-img" />
+                  <img src="assets/product-sneaker.jpg" alt="Minimalist matte-black running sneaker" class="rcs-card-img" loading="lazy" />
                   <div class="rcs-card-content">
                     <div class="rcs-card-title">AeroKnit Runner · Obsidian</div>
                     <div class="rcs-card-desc">Early-access drop. Free express shipping on your size.</div>
@@ -254,6 +254,7 @@
                     </div>
                   </div>
                 </div>
+                <div class="phone-toast" role="status" aria-live="polite"></div>
                 <div class="rcs-meta">Verified RCS · 15–30% avg CTR</div>
               </div>
             </div>
@@ -716,7 +717,7 @@
     "title": "AeroKnit v2 — Shipped",
     "mediaUrl": "https://cdn.trueroute.in/aeroknit.jpg",
     "suggestions": [
-      { "type": "openUrl", "label": "Track Live", "url": "https://..." },
+      { "type": "openUrl", "label": "Track Live", "url": "https://trueroute.in/track" },
       { "type": "reply", "label": "Reschedule" }
     ]
   }

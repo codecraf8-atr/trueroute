@@ -13,7 +13,7 @@
 
   --ink: #ffffff;
   --ink-muted: #a1a6b0;
-  --ink-subtle: #6e7480;
+  --ink-subtle: #8a919e;
 
   --cobalt: #0f52ff;
   --cobalt-bright: #4d82ff;
@@ -78,6 +78,13 @@ button {
   background: none;
   border: none;
   cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--cobalt-bright);
+  outline-offset: 2px;
 }
 
 .sr-only {
@@ -642,13 +649,6 @@ button {
   opacity: 0.22;
   margin: 4px auto 8px;
   flex-shrink: 0;
-}
-
-.phone-frame {
-  width: 100%;
-  max-width: 320px;
-  min-height: 560px;
-  margin: 0 auto;
 }
 
 .phone-chrome {
@@ -1837,6 +1837,11 @@ button {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .live-pulse,
+  .typing-dots span {
+    animation: none;
   }
 }
 
